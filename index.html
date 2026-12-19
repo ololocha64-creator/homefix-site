@@ -15,13 +15,18 @@
   "@type": "HomeAndConstructionBusiness",
   "name": "HomeFix",
   "description": "Ремонтно-будівельна компанія в Кривому Розі та околицях.",
-  "telephone": "[ВАШ ТЕЛЕФОН]",
+  "telephone": "+380739885542",
+  "sameAs": ["https://t.me/GringoCook0LD"],
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"17:00","closes":"22:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"08:00","closes":"20:00"}
+  ],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Кривий Ріг",
     "addressCountry": "UA"
   },
-  "areaServed": { "@type": "City", "name": "Кривий Ріг" },
+  "areaServed": [{ "@type": "City", "name": "Кривий Ріг" }, { "@type": "AdministrativeArea", "name": "Криворізький район" }],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Послуги HomeFix",
@@ -48,7 +53,9 @@
   "mainEntity": [
     {"@type":"Question","name":"Ви працюєте з матеріалами замовника?","acceptedAnswer":{"@type":"Answer","text":"Так. Можемо також самі закупити матеріали і привезти на об'єкт."}},
     {"@type":"Question","name":"Чи можна замовити кілька робіт одразу?","acceptedAnswer":{"@type":"Answer","text":"Так — електрика, зварювання, паркан і вивіз сміття однією командою."}},
-    {"@type":"Question","name":"Де ви працюєте?","acceptedAnswer":{"@type":"Answer","text":"Кривий Ріг та околиці."}},
+    {"@type":"Question","name":"Де ви працюєте?","acceptedAnswer":{"@type":"Answer","text":"Усі райони Кривого Рогу та найближчі села й селища."}},
+    {"@type":"Question","name":"Скільки коштує виклик майстра?","acceptedAnswer":{"@type":"Answer","text":"Виїзд на замір і кошторис — 500 грн. Якщо замовляєте роботи, ця сума зараховується в їхню вартість."}},
+    {"@type":"Question","name":"Ви працюєте ввечері та у вихідні?","acceptedAnswer":{"@type":"Answer","text":"Так: у будні виїжджаємо з 17:00, у суботу й неділю — з 8:00 до 20:00."}},
     {"@type":"Question","name":"Як формується ціна?","acceptedAnswer":{"@type":"Answer","text":"Після заміру складаємо кошторис з окремою ціною за матеріали та роботу. Вартість погоджуємо до початку робіт."}}
   ]
 }
@@ -69,7 +76,7 @@
       <a href="#faq">Питання</a>
       <a href="#contacts">Контакти</a>
     </nav>
-    <a class="top__phone" href="tel:[ВАШ ТЕЛЕФОН]">[ВАШ ТЕЛЕФОН]</a>
+    <a class="top__phone" href="tel:+380739885542">+38 073 988 55 42</a>
   </div>
 </header>
 
@@ -109,7 +116,7 @@
     <p>Працюємо по Кривому Рогу та околицях. Матеріали можемо закупити й привезти самі — власний транспорт. Ціни вказані за роботу, без матеріалів; точна сума — після заміру.</p>
   </div>
   <div class="cards">
-    <article class="card"><span class="num">01</span><h3>Ремонт квартир і будинків</h3><p>Чорнові та чистові роботи, ГКЛ і OSB, кладка цегли.</p><b>шпаклівка від 150 грн/м²</b></article>
+    <article class="card"><span class="num">01</span><h3>Ремонт квартир і будинків</h3><p>Металокаркас під ГКЛ, штукатурка по маяках, шпаклівка, OSB, кладка цегли.</p><b>шпаклівка від 150 грн/м²</b></article>
     <article class="card"><span class="num">02</span><h3>Електромонтаж 220 В</h3><p>Розетки, вимикачі, освітлення, підключення техніки.</p><b>від 150 грн/точка</b></article>
     <article class="card"><span class="num">03</span><h3>Зварювальні роботи</h3><p>Ворота, навіси, металоконструкції під розмір.</p><b>монтаж воріт від 1 500 грн</b></article>
     <article class="card"><span class="num">04</span><h3>Паркани з профнастилу</h3><p>Стовпи, лаги, монтаж під ключ.</p><b>від 150 грн/м²</b></article>
@@ -128,7 +135,7 @@
   <div class="wrap band__in">
     <div>
       <h2>HomeFix — робимо як для себе</h2>
-      <p>Безкоштовний виїзд на замір і кошторис по місту.</p>
+      <p>Замір і кошторис — 500 грн. Замовляєте роботи — зараховуємо цю суму в оплату.</p>
     </div>
     <a href="#contacts" class="btn">Замовити замір</a>
   </div>
@@ -167,10 +174,11 @@
 <section id="faq" class="wrap sec">
   <h2>Часті питання</h2><div class="bar"></div>
   <div class="faq">
-    <details open><summary>Скільки коштує виклик майстра?</summary><p>[УМОВИ ВИЇЗДУ ТА ЦІНА]</p></details>
+    <details open><summary>Скільки коштує виклик майстра?</summary><p>Виїзд на замір і кошторис — 500 грн. Якщо замовляєте роботи, ця сума зараховується в їхню вартість.</p></details>
+    <details open><summary>Ви працюєте ввечері та у вихідні?</summary><p>Так: у будні виїжджаємо з 17:00, у суботу й неділю — з 8:00 до 20:00. Зручно, якщо ви самі працюєте вдень.</p></details>
     <details open><summary>Ви працюєте з матеріалами замовника?</summary><p>Так. Можемо також самі закупити матеріали і привезти на об'єкт.</p></details>
     <details open><summary>Чи можна замовити кілька робіт одразу?</summary><p>Так — електрика, зварювання, паркан і вивіз сміття однією командою.</p></details>
-    <details open><summary>Де ви працюєте?</summary><p>Кривий Ріг та околиці. [РАЙОНИ / ВІДСТАНЬ ВИЇЗДУ]</p></details>
+    <details open><summary>Де ви працюєте?</summary><p>Усі райони Кривого Рогу та найближчі села й селища.</p></details>
     <details open><summary>Як формується ціна?</summary><p>Після заміру складаємо кошторис з окремою ціною за матеріали та роботу. Вартість погоджуємо до початку робіт.</p></details>
   </div>
 </section>
@@ -189,10 +197,12 @@
       <a href="#faq">Питання</a>
     </nav>
     <div class="foot__contacts">
-      <a class="foot__phone" href="tel:[ВАШ ТЕЛЕФОН]">[ВАШ ТЕЛЕФОН]</a>
-      <div>Telegram / Viber: [ВАШ НІК]</div>
-      <div>Графік: [ГОДИНИ РОБОТИ]</div>
-      <a href="tel:[ВАШ ТЕЛЕФОН]" class="btn">Залишити заявку</a>
+      <a class="foot__phone" href="tel:+380739885542">+38 073 988 55 42</a>
+      <div>Влад</div>
+      <div>Telegram: <a href="https://t.me/GringoCook0LD" style="color:#FDBA74">@GringoCook0LD</a></div>
+      <div>Заявки приймаємо щодня</div>
+      <div>Виїзди: пн–пт з 17:00, сб–нд 8:00–20:00</div>
+      <a href="https://t.me/GringoCook0LD" class="btn">Написати в Telegram</a>
     </div>
   </div>
 </footer>
