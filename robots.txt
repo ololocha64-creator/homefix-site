@@ -21,3 +21,5 @@ Allow: /
 
 User-agent: PerplexityBot
 Allow: /
+
+Sitemap: https://ololocha64-creator.github.io/homefix-site/sitemap.xml
