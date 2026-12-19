@@ -11,9 +11,11 @@
 <meta property="og:description" content="Ремонт, електрика, зварювання, паркани, покрівля, моноліт, септики. Ціни на всі роботи.">
 <meta property="og:url" content="https://ololocha64-creator.github.io/homefix-site/">
 <meta property="og:locale" content="uk_UA">
+<meta name="theme-color" content="#121417">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <!-- business:start -->
 <script type="application/ld+json">
@@ -1308,33 +1310,77 @@
 }
 </script>
 <!-- business:end -->
+<!-- faqld:start -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"Ви працюєте з матеріалами замовника?","acceptedAnswer":{"@type":"Answer","text":"Так. Можемо також самі закупити матеріали і привезти на об'єкт."}},
-    {"@type":"Question","name":"Чи можна замовити кілька робіт одразу?","acceptedAnswer":{"@type":"Answer","text":"Так — електрика, зварювання, паркан і вивіз сміття однією командою."}},
-    {"@type":"Question","name":"Де ви працюєте?","acceptedAnswer":{"@type":"Answer","text":"Усі райони Кривого Рогу та найближчі села й селища."}},
-    {"@type":"Question","name":"Скільки коштує виклик майстра?","acceptedAnswer":{"@type":"Answer","text":"Виїзд на замір і кошторис — 500 грн. Якщо замовляєте роботи, ця сума зараховується в їхню вартість."}},
-    {"@type":"Question","name":"Ви працюєте ввечері та у вихідні?","acceptedAnswer":{"@type":"Answer","text":"Так: у будні виїжджаємо з 17:00, у суботу й неділю — з 8:00 до 20:00."}},
-    {"@type":"Question","name":"Як формується ціна?","acceptedAnswer":{"@type":"Answer","text":"Після заміру складаємо кошторис з окремою ціною за матеріали та роботу. Вартість погоджуємо до початку робіт."}}
+    {
+      "@type": "Question",
+      "name": "Скільки коштує виклик майстра?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Виїзд на замір і кошторис — 500 грн. Якщо замовляєте роботи, ця сума зараховується в їхню вартість."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ви працюєте ввечері та у вихідні?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так: у будні виїжджаємо з 17:00, у суботу й неділю — з 8:00 до 20:00. Зручно, якщо ви самі працюєте вдень."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ви працюєте з матеріалами замовника?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так. Можемо також самі закупити матеріали і привезти на об'єкт."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи можна замовити кілька робіт одразу?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так — електрика, зварювання, паркан і вивіз сміття однією командою."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Де ви працюєте?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Усі райони Кривого Рогу та найближчі села й селища."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як формується ціна?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Після заміру складаємо кошторис з окремою ціною за матеріали та роботу. Вартість погоджуємо до початку робіт."
+      }
+    }
   ]
 }
 </script>
+<!-- faqld:end -->
 </head>
 <body>
 
 <header class="top">
   <div class="wrap top__in">
     <a href="#top" class="logo" aria-label="HomeFix — на початок">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M6 10v10h12V10"/><path d="m10 15 2-2 3 3"/></svg>
-      <span>HOMEFIX</span>
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#B5632D"/><path d="M8 15.5 16 9l8 6.5M11 14v9h10v-9" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>HomeFix</span>
     </a>
     <nav class="nav" aria-label="Головне меню">
       <a href="#services">Послуги</a>
       <a href="#process">Як працюємо</a>
-      <a href="#works">Наші роботи</a>
+      <a href="#estimate">Кошторис</a>
       <a href="#faq">Питання</a>
       <a href="#contacts">Контакти</a>
     </nav>
@@ -1345,108 +1391,153 @@
 <main>
 <section id="top" class="hero">
   <div class="wrap hero__in">
-    <div class="hero__menu">
-      <div class="hero__menu-title"><span class="burger" aria-hidden="true"></span>ПОСЛУГИ</div>
-      <ul>
-<!-- menu:start -->
-        <li><a href="remont-kvartyr-kryvyi-rih/" data-open="remont">Ремонт квартир і будинків</a></li>
-        <li><a href="elektryk-kryvyi-rih/" data-open="elektryka">Електромонтаж 220 В</a></li>
-        <li><a href="zvaryuvalni-roboty-kryvyi-rih/" data-open="zvaryuvannya">Зварювальні роботи</a></li>
-        <li><a href="parkan-z-profnastylu-kryvyi-rih/" data-open="parkany">Паркани з профнастилу</a></li>
-        <li><a href="pokrivelni-roboty-kryvyi-rih/" data-open="pokrivlya">Покрівля</a></li>
-        <li><a href="monolitni-roboty-kryvyi-rih/" data-open="monolit">Монолітні роботи</a></li>
-        <li><a href="prybudova-do-budynku-kryvyi-rih/" data-open="prybudovy">Прибудови</a></li>
-        <li><a href="septyk-kryvyi-rih/" data-open="septyky">Септики та каналізація</a></li>
-        <li><a href="videosposterezhennya-kryvyi-rih/" data-open="video">Відеоспостереження</a></li>
-        <li><a href="maister-na-hodynu-kryvyi-rih/" data-open="maister">Майстер на годину</a></li>
-        <li><a href="vyviz-smittya-kryvyi-rih/" data-open="smittya">Вивіз сміття</a></li>
-        <li><a href="dostavka-materialiv-kryvyi-rih/" data-open="materialy">Закупівля матеріалів</a></li>
-<!-- menu:end -->
-      </ul>
-    </div>
-    <div class="hero__card">
-      <h1>Ремонт і будівництво в Кривому Розі</h1>
-      <p>Від розетки до прибудови: електрика, зварювання, паркани, покрівля, моноліт і септики. Ціну погоджуємо до початку робіт.</p>
+    <div class="hero__text">
+      <p class="eyebrow">Кривий Ріг · ремонт і будівництво</p>
+      <h1>Робимо будинок і квартиру такими, як ви задумали</h1>
+      <p class="hero__lead">Від розетки до прибудови — одна команда. Кошторис з окремими цифрами за матеріали та роботу, ціну погоджуємо до початку робіт.</p>
       <div class="btns">
-        <a href="#contacts" class="btn">Викликати майстра</a>
-        <a href="#services" class="btn btn--ghost">Усі послуги</a>
+        <a href="https://t.me/GringoCook0LD" class="btn">Замовити замір</a>
+        <a href="#services" class="btn btn--ghost">Послуги та ціни</a>
       </div>
     </div>
+    <div class="hero__art" aria-hidden="true">
+      <svg viewBox="0 0 480 400" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <g stroke-width="1" opacity=".35">
+          <path d="M40 330h400M40 330V318M440 330V318"/>
+          <path d="M20 110v220M14 110h12M14 330h12"/>
+        </g>
+        <text x="240" y="352" text-anchor="middle" fill="currentColor" stroke="none" font-size="12" opacity=".55" font-family="Manrope, sans-serif">9 600</text>
+        <text x="8" y="226" fill="currentColor" stroke="none" font-size="12" opacity=".55" font-family="Manrope, sans-serif" transform="rotate(-90 8 226)">6 200</text>
+        <g stroke-width="2">
+          <path d="M60 300V170L200 70l140 100v130"/>
+          <path d="M40 184 200 70l160 114"/>
+          <path d="M340 300V200h100v100"/>
+          <path d="M330 206 390 162l60 44"/>
+          <path d="M40 300h420"/>
+        </g>
+        <g stroke-width="1.5" opacity=".85">
+          <rect x="100" y="200" width="56" height="50"/><path d="M128 200v50M100 225h56"/>
+          <rect x="230" y="210" width="46" height="90"/><circle cx="268" cy="258" r="2"/>
+          <rect x="365" y="225" width="50" height="40"/><path d="M390 225v40"/>
+          <path d="M175 118h50v34h-50z"/>
+        </g>
+        <g stroke="#D9894F" stroke-width="2">
+          <path d="M60 300V170M340 300V200" stroke-dasharray="6 6"/>
+          <circle cx="200" cy="70" r="4" fill="#D9894F"/>
+        </g>
+        <g stroke-width="1" opacity=".3">
+          <path d="M60 318v12M340 318v12M440 318v12"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="wrap">
+    <ul class="trust">
+      <li><b>Кошторис</b><span>до початку робіт</span></li>
+      <li><b>Свій транспорт</b><span>матеріали та вивіз сміття</span></li>
+      <li><b>Усе місто</b><span>і найближчі села</span></li>
+      <li><b>Вечори й вихідні</b><span>коли вам зручно</span></li>
+    </ul>
   </div>
 </section>
 
 <section id="services" class="wrap sec">
   <div class="sec__head">
-    <div><h2>Послуги</h2><div class="bar"></div></div>
-    <p>Працюємо по Кривому Рогу та околицях. Матеріали можемо закупити й привезти самі — власний транспорт. Ціни вказані за роботу, без матеріалів; точна сума — після заміру.</p>
+    <div><p class="eyebrow eyebrow--dark">Послуги</p><h2>Що ми робимо</h2></div>
+    <p>Натисніть на послугу — відкриється повний перелік робіт із цінами. Ціни за роботу, без матеріалів; точна сума — після заміру.</p>
   </div>
   <div class="cards">
 <!-- cards:start -->
-    <a class="card" href="remont-kvartyr-kryvyi-rih/" data-open="remont"><span class="num">01</span><h3>Ремонт квартир і будинків</h3><p>Металокаркас під ГКЛ, штукатурка по маяках, шпаклівка, OSB, кладка цегли.</p><b>шпаклівка від 150 грн/м²</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="elektryk-kryvyi-rih/" data-open="elektryka"><span class="num">02</span><h3>Електромонтаж 220 В</h3><p>Розетки, вимикачі, освітлення, підключення техніки.</p><b>від 150 грн/точка</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="zvaryuvalni-roboty-kryvyi-rih/" data-open="zvaryuvannya"><span class="num">03</span><h3>Зварювальні роботи</h3><p>Ворота, навіси, металоконструкції під розмір.</p><b>монтаж воріт від 1 500 грн</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="parkan-z-profnastylu-kryvyi-rih/" data-open="parkany"><span class="num">04</span><h3>Паркани з профнастилу</h3><p>Стовпи, лаги, монтаж під ключ.</p><b>від 150 грн/м²</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="pokrivelni-roboty-kryvyi-rih/" data-open="pokrivlya"><span class="num">05</span><h3>Покрівля</h3><p>Монтаж і ремонт даху, водостоки.</p><b>від 350 грн/м²</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="monolitni-roboty-kryvyi-rih/" data-open="monolit"><span class="num">06</span><h3>Монолітні роботи</h3><p>Фундаменти, плити, стяжки, опалубка.</p><b>від 1 500 грн/м³</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="prybudova-do-budynku-kryvyi-rih/" data-open="prybudovy"><span class="num">07</span><h3>Прибудови</h3><p>Прибудови з газобетону від фундаменту до даху.</p><b>кладка від 1 000 грн/м³</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="septyk-kryvyi-rih/" data-open="septyky"><span class="num">08</span><h3>Септики та каналізація</h3><p>Підбір, копання, встановлення, підключення.</p><b>від 15 000 грн</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="videosposterezhennya-kryvyi-rih/" data-open="video"><span class="num">09</span><h3>Відеоспостереження</h3><p>Камери для дому, двору та бізнесу.</p><b>від 500 грн/камера</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="maister-na-hodynu-kryvyi-rih/" data-open="maister"><span class="num">10</span><h3>Майстер на годину</h3><p>Меблі, полиці, карнизи, дзеркала, ТВ на стіну.</p><b>від 300 грн</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="vyviz-smittya-kryvyi-rih/" data-open="smittya"><span class="num">11</span><h3>Вивіз сміття</h3><p>Будівельне, побутове, старі меблі.</p><b>від 1 500 грн/рейс</b><span class="more">Усі ціни →</span></a>
-    <a class="card" href="dostavka-materialiv-kryvyi-rih/" data-open="materialy"><span class="num">12</span><h3>Закупівля матеріалів</h3><p>Порахуємо, купимо і привеземо на об&#x27;єкт.</p><b>доставка від 400 грн</b><span class="more">Усі ціни →</span></a>
+    <a class="card" href="remont-kvartyr-kryvyi-rih/" data-open="remont"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="6" rx="1.5"/><path d="M17 6h3v5h-8v3"/><rect x="10" y="14" width="4" height="7" rx="1"/></svg><h3>Ремонт квартир і будинків</h3><p>Металокаркас під ГКЛ, штукатурка по маяках, шпаклівка, OSB, кладка цегли.</p><div class="card__foot"><b>шпаклівка від 150 грн/м²</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="elektryk-kryvyi-rih/" data-open="elektryka"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3>Електромонтаж 220 В</h3><p>Розетки, вимикачі, освітлення, підключення техніки.</p><div class="card__foot"><b>від 150 грн/точка</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="zvaryuvalni-roboty-kryvyi-rih/" data-open="zvaryuvannya"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V4M21 21V4M3 8c3-2 6-3 9-3s6 1 9 3M3 13h18M8 7v14M12 5v16M16 7v14"/></svg><h3>Зварювальні роботи</h3><p>Ворота, навіси, металоконструкції під розмір.</p><div class="card__foot"><b>монтаж воріт від 1 500 грн</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="parkan-z-profnastylu-kryvyi-rih/" data-open="parkany"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V7l2-3 2 3v14M10 21V7l2-3 2 3v14M16 21V7l2-3 2 3v14M2 11h20M2 17h20"/></svg><h3>Паркани з профнастилу</h3><p>Стовпи, лаги, монтаж під ключ.</p><div class="card__foot"><b>від 150 грн/м²</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="pokrivelni-roboty-kryvyi-rih/" data-open="pokrivlya"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12 12 4l10 8"/><path d="M5 10v10h14V10"/><path d="M16 7V4h2v4.5"/></svg><h3>Покрівля</h3><p>Монтаж і ремонт даху, водостоки.</p><div class="card__foot"><b>від 350 грн/м²</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="monolitni-roboty-kryvyi-rih/" data-open="monolit"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7l9 5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg><h3>Монолітні роботи</h3><p>Фундаменти, плити, стяжки, опалубка.</p><div class="card__foot"><b>від 1 500 грн/м³</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="prybudova-do-budynku-kryvyi-rih/" data-open="prybudovy"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V11l6-5 6 5v10z"/><path d="M15 13h6v8h-6"/><path d="M18 6v5M15.5 8.5h5"/></svg><h3>Прибудови</h3><p>Прибудови з газобетону від фундаменту до даху.</p><div class="card__foot"><b>кладка від 1 000 грн/м³</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="septyk-kryvyi-rih/" data-open="septyky"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg><h3>Септики та каналізація</h3><p>Підбір, копання, встановлення, підключення.</p><div class="card__foot"><b>від 15 000 грн</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="videosposterezhennya-kryvyi-rih/" data-open="video"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h12l3 3v3l-3 3H3z"/><path d="M8 16v5M5 21h6"/><circle cx="9" cy="11.5" r="1.5"/></svg><h3>Відеоспостереження</h3><p>Камери для дому, двору та бізнесу.</p><div class="card__foot"><b>від 500 грн/камера</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="maister-na-hodynu-kryvyi-rih/" data-open="maister"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><h3>Майстер на годину</h3><p>Меблі, полиці, карнизи, дзеркала, ТВ на стіну.</p><div class="card__foot"><b>від 300 грн</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="vyviz-smittya-kryvyi-rih/" data-open="smittya"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h5l3 3v4h-8"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><h3>Вивіз сміття</h3><p>Будівельне, побутове, старі меблі.</p><div class="card__foot"><b>від 1 500 грн/рейс</b><span class="more">Усі ціни →</span></div></a>
+    <a class="card" href="dostavka-materialiv-kryvyi-rih/" data-open="materialy"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 9-4 9 4v10l-9 4-9-4z"/><path d="m3 7 9 4 9-4M12 11v10"/></svg><h3>Закупівля матеріалів</h3><p>Порахуємо, купимо і привеземо на об&#x27;єкт.</p><div class="card__foot"><b>доставка від 400 грн</b><span class="more">Усі ціни →</span></div></a>
 <!-- cards:end -->
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap band__in">
-    <div>
-      <h2>HomeFix — робимо як для себе</h2>
-      <p>Замір і кошторис — 500 грн. Замовляєте роботи — зараховуємо цю суму в оплату.</p>
-    </div>
-    <a href="#contacts" class="btn">Замовити замір</a>
-  </div>
-</section>
-
-<section id="process" class="wrap sec">
-  <h2>Як ми працюємо</h2><div class="bar"></div>
-  <ol class="steps">
-    <li><span>1</span><div><h3>Заявка</h3><p>Дзвінок або повідомлення в месенджер. Фото об'єкта прискорить розрахунок.</p></div></li>
-    <li><span>2</span><div><h3>Замір</h3><p>Виїзд майстра, огляд, консультація.</p></div></li>
-    <li><span>3</span><div><h3>Кошторис</h3><p>Окремо матеріали, окремо робота, підсумкова сума.</p></div></li>
-    <li><span>4</span><div><h3>Узгодження</h3><p>Фіксуємо ціну та терміни до початку робіт.</p></div></li>
-    <li><span>5</span><div><h3>Роботи</h3><p>Закупівля матеріалів, виконання, вивіз сміття.</p></div></li>
-    <li><span>6</span><div><h3>Здача</h3><p>Приймаєте результат — потім розрахунок.</p></div></li>
-  </ol>
-</section>
-
-<section class="wrap perks">
-  <div class="perk perk--dark"><h3>Ціна відома наперед</h3><p>Кошторис з окремими цифрами за матеріали та роботу. Без доплат «по ходу».</p></div>
-  <div class="perk"><h3>Великі й малі роботи</h3><p>Від полиці й люстри до монолітних робіт і прибудови — одна команда замість п'яти підрядників.</p></div>
-  <div class="perk perk--accent"><h3>Прибираємо після себе</h3><p>Вивозимо будівельне сміття своїм транспортом — окремо замовляти не треба.</p></div>
-</section>
-
-<section id="works" class="works">
+<section id="process" class="dark">
   <div class="wrap sec">
-    <h2>Наші роботи</h2><div class="bar"></div>
-    <div class="gallery">
-      <!-- Замініть на <img src="img/work1.jpg" alt="Опис роботи"> -->
-      <div class="ph">Фото роботи 1</div>
-      <div class="ph">Фото роботи 2</div>
-      <div class="ph">Фото роботи 3</div>
-    </div>
+    <p class="eyebrow">Як працюємо</p>
+    <h2>Шість кроків без сюрпризів</h2>
+    <ol class="steps">
+      <li><span>01</span><h3>Заявка</h3><p>Дзвінок або повідомлення в Telegram. Фото об'єкта прискорить розрахунок.</p></li>
+      <li><span>02</span><h3>Замір</h3><p>Виїзд майстра, огляд, консультація. 500 грн — зараховуємо в оплату робіт.</p></li>
+      <li><span>03</span><h3>Кошторис</h3><p>Окремо матеріали, окремо робота, підсумкова сума.</p></li>
+      <li><span>04</span><h3>Узгодження</h3><p>Фіксуємо ціну та терміни до початку робіт.</p></li>
+      <li><span>05</span><h3>Роботи</h3><p>Закупівля матеріалів, виконання, вивіз сміття.</p></li>
+      <li><span>06</span><h3>Здача</h3><p>Приймаєте результат — потім розрахунок.</p></li>
+    </ol>
   </div>
 </section>
+
+<section id="estimate" class="wrap sec">
+  <div class="estimate">
+    <div class="estimate__text">
+      <p class="eyebrow eyebrow--dark">Прозора ціна</p>
+      <h2>Так виглядає наш кошторис</h2>
+      <p>Кожна позиція — окремим рядком, з кількістю та ціною. Ви бачите, за що платите, ще до початку робіт.</p>
+      <a class="btn" href="https://t.me/GringoCook0LD">Отримати кошторис</a>
+    </div>
+<!-- estimate:start -->
+    <div class="estimate__doc">
+      <div class="estimate__head"><span>Кошторис · приклад</span><b>Електрика у 2-кімнатній квартирі</b></div>
+      <table>
+        <thead><tr><th>Робота</th><th>К-сть</th><th>Сума</th></tr></thead>
+        <tbody>
+        <tr><td>Встановлення або заміна розетки / вимикача</td><td>20 шт</td><td>3 000 грн</td></tr>
+        <tr><td>Підрозетник у бетон або цеглу</td><td>20 шт</td><td>2 400 грн</td></tr>
+        <tr><td>Штроблення стін</td><td>60 м.п.</td><td>4 800 грн</td></tr>
+        <tr><td>Прокладання кабелю</td><td>200 м.п.</td><td>6 000 грн</td></tr>
+        <tr><td>Збирання електрощита</td><td>1 шт</td><td>1 500 грн</td></tr>
+        <tr><td>Монтаж автомата / ПЗВ</td><td>8 шт</td><td>3 200 грн</td></tr>
+        <tr><td>Встановлення світильника</td><td>8 шт</td><td>1 600 грн</td></tr>
+        </tbody>
+      </table>
+      <div class="estimate__total"><span>Разом за роботу</span><b>22 500 грн</b></div>
+      <p class="estimate__note">Приклад розрахунку за нашим прайсом, без матеріалів. Ваша сума — після заміру.</p>
+    </div>
+<!-- estimate:end -->
+  </div>
+</section>
+
+<!-- works:start -->
+
+<!-- works:end -->
 
 <section id="faq" class="wrap sec">
-  <h2>Часті питання</h2><div class="bar"></div>
+  <p class="eyebrow eyebrow--dark">Питання</p>
+  <h2>Часті питання</h2>
   <div class="faq">
-    <details open><summary>Скільки коштує виклик майстра?</summary><p>Виїзд на замір і кошторис — 500 грн. Якщо замовляєте роботи, ця сума зараховується в їхню вартість.</p></details>
-    <details open><summary>Ви працюєте ввечері та у вихідні?</summary><p>Так: у будні виїжджаємо з 17:00, у суботу й неділю — з 8:00 до 20:00. Зручно, якщо ви самі працюєте вдень.</p></details>
-    <details open><summary>Ви працюєте з матеріалами замовника?</summary><p>Так. Можемо також самі закупити матеріали і привезти на об'єкт.</p></details>
-    <details open><summary>Чи можна замовити кілька робіт одразу?</summary><p>Так — електрика, зварювання, паркан і вивіз сміття однією командою.</p></details>
-    <details open><summary>Де ви працюєте?</summary><p>Усі райони Кривого Рогу та найближчі села й селища.</p></details>
-    <details open><summary>Як формується ціна?</summary><p>Після заміру складаємо кошторис з окремою ціною за матеріали та роботу. Вартість погоджуємо до початку робіт.</p></details>
+<!-- faq:start -->
+    <details><summary>Скільки коштує виклик майстра?</summary><p>Виїзд на замір і кошторис — 500 грн. Якщо замовляєте роботи, ця сума зараховується в їхню вартість.</p></details>
+    <details><summary>Ви працюєте ввечері та у вихідні?</summary><p>Так: у будні виїжджаємо з 17:00, у суботу й неділю — з 8:00 до 20:00. Зручно, якщо ви самі працюєте вдень.</p></details>
+    <details><summary>Ви працюєте з матеріалами замовника?</summary><p>Так. Можемо також самі закупити матеріали і привезти на об&#x27;єкт.</p></details>
+    <details><summary>Чи можна замовити кілька робіт одразу?</summary><p>Так — електрика, зварювання, паркан і вивіз сміття однією командою.</p></details>
+    <details><summary>Де ви працюєте?</summary><p>Усі райони Кривого Рогу та найближчі села й селища.</p></details>
+    <details><summary>Як формується ціна?</summary><p>Після заміру складаємо кошторис з окремою ціною за матеріали та роботу. Вартість погоджуємо до початку робіт.</p></details>
+<!-- faq:end -->
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta__in">
+    <div>
+      <h2>Розкажіть, що потрібно зробити</h2>
+      <p>Надішліть фото й опис у Telegram — підкажемо орієнтовну ціну ще до заміру.</p>
+    </div>
+    <div class="btns">
+      <a href="https://t.me/GringoCook0LD" class="btn">Написати в Telegram</a>
+      <a href="tel:+380739885542" class="btn btn--ghost">Подзвонити</a>
+    </div>
   </div>
 </section>
 </main>
@@ -1454,22 +1545,21 @@
 <footer id="contacts" class="foot">
   <div class="wrap foot__in">
     <div>
-      <div class="foot__logo">HOMEFIX</div>
-      <p>Ремонтно-будівельні роботи<br>Кривий Ріг та околиці</p>
+      <div class="foot__logo">HomeFix</div>
+      <p>Ремонтно-будівельні роботи<br>Кривий Ріг та найближчі села й селища</p>
     </div>
     <nav aria-label="Нижнє меню" class="foot__nav">
       <a href="#services">Послуги</a>
       <a href="#process">Як працюємо</a>
-      <a href="#works">Наші роботи</a>
+      <a href="#estimate">Кошторис</a>
       <a href="#faq">Питання</a>
     </nav>
     <div class="foot__contacts">
       <a class="foot__phone" href="tel:+380739885542">+38 073 988 55 42</a>
       <div>Влад</div>
-      <div>Telegram: <a href="https://t.me/GringoCook0LD" style="color:#FDBA74">@GringoCook0LD</a></div>
+      <div>Telegram: <a href="https://t.me/GringoCook0LD">@GringoCook0LD</a></div>
       <div>Заявки приймаємо щодня</div>
       <div>Виїзди: пн–пт з 17:00, сб–нд 8:00–20:00</div>
-      <a href="https://t.me/GringoCook0LD" class="btn">Написати в Telegram</a>
     </div>
   </div>
 </footer>
@@ -1737,15 +1827,15 @@
 (function () {
   function open(id) {
     var d = document.getElementById(id);
-    if (!d || typeof d.showModal !== 'function') return false;
+    if (!d || d.tagName !== 'DIALOG' || typeof d.showModal !== 'function') return false;
     d.showModal();
     return true;
   }
   document.addEventListener('click', function (e) {
     var t = e.target.closest('[data-open]');
     if (t && open(t.getAttribute('data-open'))) { e.preventDefault(); history.replaceState(null, '', '#' + t.getAttribute('data-open')); return; }
-    if (e.target.closest('[data-close]') || (e.target.tagName === 'DIALOG')) {
-      var d = e.target.closest('dialog'); d.close();
+    if (e.target.closest('[data-close]') || e.target.tagName === 'DIALOG') {
+      var d = e.target.closest('dialog'); if (d) d.close();
     }
   });
   document.querySelectorAll('dialog.price').forEach(function (d) {
